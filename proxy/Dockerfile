@@ -22,4 +22,4 @@ RUN /apps/squid/sbin/squid -N -f /apps/default_squid_config.conf -z
 RUN chown -R nobody:nogroup /apps/
 RUN chgrp -R 0 /apps && chmod -R g=u /apps
 
-EXPOSE 3128
+EXPOSE 6081
